@@ -383,6 +383,7 @@ export const AFFILIATE_PROVIDER_IDS = [
   "petermd",
   "shed",
   "taurus",
+  "rugiet",
 ];
 
 // Operator policy (Aug 2026): index everything that can honestly be indexed -

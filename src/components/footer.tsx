@@ -10,6 +10,7 @@ const COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
     links: [
       { label: "Quad by MEDVi", href: "/reviews/quad" },
       { label: "Hone Health", href: "/reviews/hone" },
+      { label: "Rugiet", href: "/reviews/rugiet" },
       { label: "Rodeo Men's Health", href: "/reviews/rodeo" },
       { label: "Rex MD", href: "/reviews/rexmd" },
       { label: "All Reviews", href: "/reviews" },

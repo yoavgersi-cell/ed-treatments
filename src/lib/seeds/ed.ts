@@ -70,7 +70,7 @@ export const edConfig: SiteConfig = {
     // maps by index to the matching `positions` row below.
     // DirectMeds is removed from the ranked comparison (chart + top picks). Its
     // review and battle pages stay live; re-add the id here to restore it.
-    providerOrder: ["quad", "hone", "hims", "rodeo", "rexmd", "dudemeds", "braverx", "petermd", "shed", "taurus"],
+    providerOrder: ["quad", "hone", "rugiet", "hims", "rodeo", "rexmd", "dudemeds", "braverx", "petermd", "shed", "taurus"],
     positions: [
       { score: 9.8, starRating: 5, label: "Exceptional", badge: "Our Top Pick" },
       { score: 9.6, starRating: 5, label: "Excellent" },
@@ -82,6 +82,7 @@ export const edConfig: SiteConfig = {
       { score: 8.4, starRating: 4, label: "Very Good" },
       { score: 8.2, starRating: 4, label: "Very Good" },
       { score: 8.0, starRating: 4, label: "Very Good" },
+      { score: 7.8, starRating: 4, label: "Very Good" },
     ],
   },
 
@@ -430,6 +431,22 @@ export const edConfig: SiteConfig = {
       affiliateUrl: "https://track.revoffers.com/aff_c?offer_id=1453&aff_id=12904&url_id=11984",
       ctaText: "Visit Site",
     },
+    {
+      id: "rugiet",
+      name: "Rugiet",
+      tagline:
+        "A men's-health telehealth brand whose Rugiet Ready is a compounded, fast-dissolving sublingual ED troche - sildenafil, tadalafil and apomorphine in one customizable dose",
+      logo: "/logo-rugiet.svg",
+      smallLogo: "/logo-rugiet.svg",
+      highlights: [
+        "Rugiet Ready: compounded 3-in-1 dissolvable sublingual troche",
+        "Sildenafil + tadalafil + apomorphine in one customizable dose",
+        "Rx-only after a licensed-provider review",
+        "Discreet home delivery, dose strengths adjustable",
+      ],
+      affiliateUrl: "https://track.revoffers.com/aff_c?offer_id=1364&aff_id=12904",
+      ctaText: "Visit Site",
+    },
   ],
 
   reviews: [
@@ -768,7 +785,7 @@ export const edConfig: SiteConfig = {
         },
         {
           heading: "The sublingual 4-in-1: Rodeo's differentiator",
-          body: `<p>Rodeo's point of difference is the <strong>format and the blend together</strong>. Most ED medication is a swallowed tablet with one active ingredient; Rodeo packs several actives into a <strong>single sublingual dose</strong>. The multi-mechanism approach is aimed squarely at men for whom a single standard pill underperforms - combining the vascular action of PDE5 inhibitors with apomorphine's central effect and L-citrulline's blood-flow support. The sublingual route can also mean <strong>faster absorption</strong> than a pill that has to pass through the stomach. If a multi-ingredient, non-swallowed dose is what appeals to you, it's worth comparing directly against the other compounded options - our <a href="/reviews/directmeds">DirectMeds (DirectMax)</a> and <a href="/reviews/quad">Quad by MEDVi</a> reviews cover the closest competitors, and our <a href="/articles/best-4-in-1-ed-medication">best 4-in-1 ED medication</a> guide compares the field.</p>`,
+          body: `<p>Rodeo's point of difference is the <strong>format and the blend together</strong>. Most ED medication is a swallowed tablet with one active ingredient; Rodeo packs several actives into a <strong>single sublingual dose</strong>. The multi-mechanism approach is aimed squarely at men for whom a single standard pill underperforms - combining the vascular action of PDE5 inhibitors with apomorphine's central effect and L-citrulline's blood-flow support. The sublingual route can also mean <strong>faster absorption</strong> than a pill that has to pass through the stomach. If a multi-ingredient, non-swallowed dose is what appeals to you, it's worth comparing directly against the other compounded options - our <a href="/reviews/directmeds">DirectMeds (DirectMax)</a>, <a href="/reviews/rugiet">Rugiet</a> and <a href="/reviews/quad">Quad by MEDVi</a> reviews cover the closest competitors, and our <a href="/articles/best-4-in-1-ed-medication">best 4-in-1 ED medication</a> guide compares the field.</p>`,
         },
         {
           heading: "Products and pricing",
@@ -1273,7 +1290,7 @@ export const edConfig: SiteConfig = {
         },
         {
           heading: "How DirectMeds compares",
-          body: `<p>DirectMax's natural comparisons are the other compounded dissolvables we rank. Against <a href="/reviews/braverx">BraveRX</a>, it uses the <strong>same three actives</strong> (sildenafil, tadalafil, apomorphine), so the decision comes down to pricing model and brand - DirectMeds' per-dose pricing is the differentiator. Against <a href="/reviews/quad">Quad by MEDVi</a>, Quad adds a fourth ingredient (L-citrulline) and bills as a monthly plan, while DirectMax keeps three actives and charges per dose - we put them head-to-head in <a href="/quad-vs-directmeds">Quad vs DirectMeds</a>. Against <a href="/reviews/rodeo">Rodeo Men's Health</a> and <a href="/reviews/taurus">Taurus</a>, two other compounded sublingual options, the difference is format, blend and pricing transparency - DirectMax keeps a clear per-dose price, where those brands' figures vary. And against a big brand-name menu, see our head-to-head in <a href="/directmeds-vs-rexmd">DirectMeds vs Rex MD</a>. Against a <strong>single generic pill</strong>, DirectMax's edge is the multi-mechanism blend and dissolvable format, at a higher per-dose cost and without FDA-approved-drug status. Weigh every licensed clinic on our <a href="/">ED treatment comparison</a>.</p><p><em>This review is general information, not medical advice. A licensed clinician decides whether DirectMax, or any ED treatment, is appropriate for you - especially if you take nitrates or have a heart condition.</em></p>`,
+          body: `<p>DirectMax's natural comparisons are the other compounded dissolvables we rank. Against <a href="/reviews/braverx">BraveRX</a>, it uses the <strong>same three actives</strong> (sildenafil, tadalafil, apomorphine), so the decision comes down to pricing model and brand - DirectMeds' per-dose pricing is the differentiator. Against <a href="/reviews/quad">Quad by MEDVi</a>, Quad adds a fourth ingredient (L-citrulline) and bills as a monthly plan, while DirectMax keeps three actives and charges per dose - we put them head-to-head in <a href="/quad-vs-directmeds">Quad vs DirectMeds</a>. Against <a href="/reviews/rodeo">Rodeo Men's Health</a>, <a href="/reviews/rugiet">Rugiet</a> and <a href="/reviews/taurus">Taurus</a>, other compounded sublingual options, the difference is format, blend and pricing transparency - DirectMax keeps a clear per-dose price, where those brands' figures vary. And against a big brand-name menu, see our head-to-head in <a href="/directmeds-vs-rexmd">DirectMeds vs Rex MD</a>. Against a <strong>single generic pill</strong>, DirectMax's edge is the multi-mechanism blend and dissolvable format, at a higher per-dose cost and without FDA-approved-drug status. Weigh every licensed clinic on our <a href="/">ED treatment comparison</a>.</p><p><em>This review is general information, not medical advice. A licensed clinician decides whether DirectMax, or any ED treatment, is appropriate for you - especially if you take nitrates or have a heart condition.</em></p>`,
         },
       ],
     },
@@ -1362,6 +1379,91 @@ export const edConfig: SiteConfig = {
         {
           heading: "Safety and the bottom line",
           body: `<p>Taurus Charge is built on standard PDE5 inhibitors plus apomorphine, so the core safety rules are the familiar ones: mostly mild, temporary side effects (headache, flushing, congestion, and - from the apomorphine - possible nausea), and the absolute rule that ED medication <strong>must never be combined with nitrates</strong>. The licensed-provider review is the safeguard that screens for that and decides whether a compounded multi-ingredient product is right for you - which, given the point above about cardiovascular screening, is worth engaging with honestly.</p><p>The bottom line: Taurus is a credible compounded option and a legitimate telehealth brand that also offers TRT - placed last in our current rankings largely because it's newer and its ED details are reported less consistently than the established names above it, not because it's a bad choice. If it fits what you want and the verified specifics check out, it's worth a look; otherwise our higher-ranked compounded picks are the safer starting point. Compare them all on our <a href="/">ED treatment comparison</a>.</p><p><em>This review is general information, not medical advice. A licensed clinician decides whether Taurus Charge, or any ED treatment, is appropriate for you - especially if you take nitrates or have a heart condition.</em></p>`,
+        },
+      ],
+    },
+    {
+      slug: "rugiet",
+      providerId: "rugiet",
+      shortSummary:
+        "One of the best-known compounded ED brands: Rugiet Ready is a fast-dissolving sublingual troche combining sildenafil, tadalafil and apomorphine in one customizable dose. A legitimate, established option in the multi-ingredient class - with the usual compounded caveats, chiefly that the three-drug combination itself has no published safety trials.",
+      reviewIntro:
+        "Rugiet is a men's-health telehealth brand built around Rugiet Ready - a compounded, fast-dissolving sublingual troche that blends three actives (sildenafil, tadalafil and apomorphine) into a single, dose-customizable medication. It competes directly with the other compounded multi-ingredient dissolvables we rank, and it's one of the more recognizable names in the category thanks to heavy marketing. It's prescribed the legitimate way - an online intake, a licensed-provider review, discreet delivery - and its calling card is a tailorable dose. Like every compounded blend, it isn't FDA-approved the way standalone generics are, and the specific three-drug combination hasn't been through published safety trials, so this review covers what it offers, where it stands out, and exactly what to weigh.",
+      keyFeatures: [
+        "Rugiet Ready: compounded 3-in-1 sublingual (under-the-tongue) troche",
+        "Combines sildenafil + tadalafil + apomorphine in one dose",
+        "Dose strengths are customizable (set after the provider review)",
+        "Rx-only after a licensed-provider questionnaire review",
+        "Established, widely marketed brand with a large public review record",
+      ],
+      pricingSummary:
+        "Approximate only - confirm at checkout. Compounded multi-ingredient programs like Rugiet Ready are priced well above a plain generic pill and are typically billed as a subscription that bundles the provider review and shipping, with the per-dose cost depending on the strength and quantity your provider sets. Promotional and bundle rates change often, so treat any figure you see as a starting point and verify the current price, what it covers, and the refill/cancellation terms on Rugiet's own site before subscribing.",
+      treatmentOptions: [
+        "Rugiet Ready - compounded 3-in-1 sublingual troche (Rx only)",
+        "Sildenafil + tadalafil (PDE5 inhibitors), with apomorphine",
+        "Customizable dose strength set by the prescribing provider",
+        "Online provider evaluation and follow-up",
+      ],
+      pros: [
+        "Well-known, established brand in the compounded multi-ingredient class",
+        "Fast-dissolving sublingual format - no pill to swallow",
+        "Customizable dosing, tuned after the provider review",
+        "Multi-mechanism blend aimed at men a single pill underwhelms",
+        "Legitimate flow: licensed-provider review before prescribing",
+      ],
+      cons: [
+        "Compounded blend isn't FDA-approved like standalone generics",
+        "No published safety trials of the specific three-drug combination",
+        "Apomorphine can cause nausea, and combining actives can raise side-effect odds",
+        "Priced as a step-up subscription, not a cheap first-line generic",
+        "Full inactive-ingredient list isn't always easy to find up front",
+      ],
+      bestFor: [
+        "Men who tried a standard single-ingredient pill and wanted more",
+        "Those who want a customizable, multi-ingredient dose in a sublingual format",
+        "Men who prefer an established, recognizable brand in the compounded class",
+      ],
+      finalVerdict:
+        "Rugiet is one of the most recognizable names in the compounded, multi-ingredient class, and Rugiet Ready is a credible example of it: a fast-dissolving sublingual troche that blends sildenafil, tadalafil and apomorphine into a single, dose-customizable medication, prescribed through the standard legitimate telehealth flow. Its strengths are real - a tailorable dose, a convenient under-the-tongue format, and an established brand with a large public track record. The honest caveats are the ones that apply to every compounded product, plus one specific to three-drug blends: it isn't FDA-approved the way standalone generics are, the apomorphine component can cause nausea, and the specific combination of all three actives hasn't been evaluated in published safety trials, which puts more weight on the licensed-provider review deciding it's right for you. It's positioned as a step-up for men a single pill underwhelmed rather than a first-line generic, so it costs more. If that fits you, it's a strong, well-supported pick worth comparing against our other compounded options; if you simply want the cheapest proven generic, a value clinic will undercut it. This review is general information, not medical advice.",
+      howItWorks: [
+        {
+          timing: "Step 1",
+          title: "Online questionnaire",
+          detail: "Complete a confidential medical intake covering your symptoms, health history and medications - the safety screen before any prescription.",
+        },
+        {
+          timing: "Step 2",
+          title: "Licensed-provider review",
+          detail: "A licensed provider reviews your intake and, if appropriate, prescribes Rugiet Ready at a dose tailored to you and confirms your price.",
+        },
+        {
+          timing: "Step 3",
+          title: "Discreet delivery",
+          detail: "If prescribed, your treatment ships discreetly to your door, typically on a subscription you can manage online.",
+        },
+      ],
+      trustBadges: ["Compounded 3-in-1 sublingual", "Licensed-provider review", "Customizable dose"],
+      updatedAt: UPDATED,
+      sections: [
+        {
+          heading: "What Rugiet is",
+          body: `<p>Rugiet is a <strong>men's-health telehealth brand</strong> whose flagship ED product is <strong>Rugiet Ready</strong> - a <strong>compounded, fast-dissolving sublingual troche</strong> (taken under the tongue rather than swallowed) that blends three active ingredients into one dose: <strong>sildenafil and tadalafil</strong> (the PDE5 inhibitors in Viagra and Cialis) plus <strong>apomorphine</strong>, which acts on the brain's arousal pathway rather than on blood vessels directly. Its signature feature is a <strong>customizable dose</strong> - the exact strengths are set by the prescribing provider - and it's one of the more heavily marketed, recognizable names in the compounded category. It's prescribed the legitimate way: an online intake, a <strong>licensed-provider review</strong>, and discreet delivery if appropriate. That places it squarely in the same compounded, multi-mechanism class as several of our other picks.</p>`,
+        },
+        {
+          heading: "Rugiet Ready: the compounded 3-in-1 troche",
+          body: `<p>Rugiet Ready's point of difference is the <strong>blend plus the format plus the customizable dose</strong>. Rather than a single active, it combines <strong>sildenafil + tadalafil + apomorphine</strong>: pairing a shorter-acting and a longer-acting PDE5 inhibitor with a central-arousal agent, delivered in a sublingual troche designed to dissolve quickly. The multi-mechanism idea is aimed at men for whom a standard single pill underperformed, and the under-the-tongue route is pitched for faster, more convenient dosing than a swallowed tablet. The brand markets fast onset and a long effective window (up to ~36 hours, driven by the tadalafil component) - treat those as brand claims and judge by your own response. If a multi-ingredient sublingual dose is what you're after, compare it against the closest options in our <a href="/reviews/directmeds">DirectMeds</a>, <a href="/reviews/braverx">BraveRX</a>, <a href="/reviews/quad">Quad by MEDVi</a> and <a href="/reviews/rodeo">Rodeo</a> reviews, and the broader field in our <a href="/articles/best-4-in-1-ed-medication">best 4-in-1 ED medication</a> guide.</p>`,
+        },
+        {
+          heading: "The honest caveats: compounded, and an untested combination",
+          body: `<p>Two things to go in clear-eyed about. First, like every compounded multi-ingredient blend, Rugiet Ready <strong>isn't FDA-approved the way standalone generics are</strong> - compounding is legal and widely used, but it means the specific combination hasn't been through the FDA's drug-approval process, so the licensed-provider review carries more weight. Second, and specific to three-drug blends: while sildenafil and tadalafil are individually well studied, the <strong>combination of all three actives (including apomorphine) has not been evaluated in published safety trials</strong>, and stacking more actives into one dose can raise the odds of side effects. Some reviewers also note that a full inactive-ingredient list isn't always easy to find up front. None of this makes Rugiet illegitimate - it's an established brand using a legitimate prescribing flow - but it's a clear reason to be honest and complete on the medical questionnaire and to lean on the provider's judgment about whether a three-ingredient compound is right for you. Our guide to <a href="/articles/ed-medication-side-effects">ED medication side effects</a> covers the broader picture.</p>`,
+        },
+        {
+          heading: "How it works, and safety",
+          body: `<p>The process is the standard, legitimate telehealth flow: you <strong>complete an online questionnaire</strong>, a <strong>licensed provider reviews it</strong> and, if appropriate, prescribes Rugiet Ready at a tailored dose and confirms your price, and your <strong>treatment ships discreetly</strong> on a subscription you manage online. That licensed-provider review is the non-negotiable safeguard - and, unlike the "no-prescription" sellers we warn about in our guide to <a href="/articles/ed-meds-without-prescription">ED meds without a prescription</a>, Rugiet keeps it.</p><p>On safety, Rugiet Ready is built on standard PDE5 inhibitors plus apomorphine, so the core rules are the familiar ones: mostly mild, temporary side effects (headache, flushing, nasal congestion, indigestion, and - from the apomorphine - possible nausea), and the absolute rule that ED medication <strong>must never be combined with nitrates</strong>. Because a brief online intake may not include the thorough cardiovascular screening these medications ideally warrant, be especially candid about your heart health and medications on the questionnaire. If low testosterone might be part of your picture, see our guide to <a href="/articles/can-low-testosterone-cause-ed">whether low testosterone causes ED</a> and our lab-first top pick, <a href="/reviews/hone">Hone Health</a>.</p>`,
+        },
+        {
+          heading: "The bottom line",
+          body: `<p>Rugiet earns a high place in our compounded rankings on the strength of being an established, well-supported brand with a customizable, convenient 3-in-1 sublingual dose and a legitimate prescribing flow. It sits just behind our top compounded pick and our lab-first testosterone specialist because of the caveats that apply to any three-drug compound - no FDA-approved-drug status, no published safety data on the specific combination, and the possibility of nausea from apomorphine - not because of any weakness in how it's delivered. If you want a recognizable compounded brand and a dose tuned to you, and the verified specifics check out after your provider review, Rugiet is a strong option; if you simply want the cheapest proven generic, a value clinic will undercut it. Compare every licensed clinic on our <a href="/">ED treatment comparison</a>.</p><p><em>This review is general information, not medical advice. A licensed clinician decides whether Rugiet Ready, or any ED treatment, is appropriate for you - especially if you take nitrates or have a heart condition.</em></p>`,
         },
       ],
     },

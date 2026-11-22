@@ -252,6 +252,7 @@ const REVIEWED_LATER: Record<string, PageReview> = {
   "/articles/blood-pressure-medication-and-erectile-dysfunction": { reviewer: "francheska-capistrano", reviewedAt: "2026-11-13" },
   "/articles/why-ed-medication-isnt-working": { reviewer: "francheska-capistrano", reviewedAt: "2026-11-15" },
   "/articles/best-ed-treatment-for-older-men": { reviewer: "francheska-capistrano", reviewedAt: "2026-11-17" },
+  "/reviews/rugiet": { reviewer: "francheska-capistrano", reviewedAt: "2026-11-22" },
 };
 
 export const REVIEW_LOG: Record<string, PageReview> = {
