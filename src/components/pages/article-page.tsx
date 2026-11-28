@@ -415,7 +415,7 @@ export async function ArticlePageView({ slug, ctx }: { slug: string; ctx: SiteCo
                   {/* div (not p) so author HTML can include block elements -
                       lists, tables, callouts - styled via .article-body css */}
                   <div
-                    className="article-body text-[16px] leading-[1.75] text-gray-800 [&_a]:text-[#111111] [&_a]:font-medium [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:text-[#000000]"
+                    className="article-body text-[16px] leading-[1.75] text-gray-800"
                     dangerouslySetInnerHTML={{ __html: enhanceArticleHtml(section.body) }}
                   />
                 </section>

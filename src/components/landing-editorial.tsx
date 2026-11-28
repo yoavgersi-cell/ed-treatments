@@ -15,7 +15,7 @@ export function LandingEditorial({ sections }: LandingEditorialProps) {
             {section.heading}
           </h2>
           <p
-            className="mb-4 [&_a]:font-semibold [&_a]:text-[#111111] hover:[&_a]:underline"
+            className="mb-4 [&_a]:font-semibold [&_a]:text-[#111111] [&_a]:underline [&_a]:underline-offset-2 [&_a]:[-webkit-tap-highlight-color:rgba(17,17,17,0.12)]"
             dangerouslySetInnerHTML={{ __html: section.body }}
           />
           {section.bullets && section.bullets.length > 0 && (

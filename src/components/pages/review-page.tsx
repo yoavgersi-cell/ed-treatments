@@ -779,7 +779,7 @@ export async function ReviewPageView({ slug, ctx }: { slug: string; ctx: SiteCon
               <section key={i}>
                 <h2 className="mb-3 text-[20px] font-bold text-[#191919]">{section.heading}</h2>
                 <div
-                  className="article-body text-[16px] leading-[1.75] text-gray-800 [&_a]:text-[#111111] [&_a]:font-medium [&_a]:underline [&_a]:underline-offset-2 hover:[&_a]:text-[#000000]"
+                  className="article-body text-[16px] leading-[1.75] text-gray-800"
                   dangerouslySetInnerHTML={{ __html: enhanceArticleHtml(section.body) }}
                 />
               </section>

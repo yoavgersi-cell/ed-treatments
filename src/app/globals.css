@@ -198,6 +198,33 @@ html[data-hub] .hub-name {
   text-transform: uppercase;
   color: #111111;
 }
+/* ───── Inline content links: clear affordance + mobile-friendly tap targets ─────
+   Centralized here (the article/review body containers no longer set link
+   utilities) so inline links read as tappable and are comfortable to hit on a
+   touch screen: an always-on underline (never hover-only), a visible tap
+   highlight, and a taller hit area plus thicker underline on small screens.
+   The .cta-row a rules below come after this and intentionally override it. */
+.article-body a {
+  color: #111111;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  -webkit-tap-highlight-color: rgba(17, 17, 17, 0.12);
+}
+.article-body a:hover {
+  color: #000000;
+}
+@media (max-width: 640px) {
+  .article-body a {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    /* Expands the vertical tap area on touch screens without shifting the
+       inline text layout. */
+    padding-block: 3px;
+  }
+}
+
 .article-body .cta-row {
   margin: 1em 0;
 }
