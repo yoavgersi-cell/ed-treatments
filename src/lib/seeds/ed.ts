@@ -2821,11 +2821,11 @@ export const edConfig: SiteConfig = {
       slug: "over-the-counter-ed-treatment",
       title: "Over-the-Counter ED Pills: What Actually Works (2026)",
       description:
-        "Are there over-the-counter ED pills that actually work - at Walmart, CVS or gas stations? The honest answer on \"OTC ED\" products, whether any are FDA-approved, the hidden-ingredient and heart risks, and the legitimate route that works.",
+        "Are there over-the-counter ED pills that work - at Walmart, CVS or gas stations? The honest 2026 answer: can you buy Viagra, Cialis or sildenafil over the counter, what the Eroxon gel really is, whether any OTC option is FDA-approved, the hidden-ingredient and heart risks, and the legitimate route that works.",
       category: "Treatments",
-      readTime: "9 min read",
+      readTime: "12 min read",
       publishedAt: "2026-09-13",
-      updatedAt: "2026-10-11",
+      updatedAt: "2026-12-11",
       heroColor: "#2a1a3a",
       author: "ED Treatment Editorial Team",
       keyTakeaways: [
@@ -2833,6 +2833,7 @@ export const edConfig: SiteConfig = {
         "Most products marketed as \"OTC ED\" are herbal supplements or \"gas station\" pills that are unregulated and not proven to treat ED.",
         "The FDA has repeatedly warned that some of these products contain hidden, undisclosed prescription drug ingredients - a real safety risk.",
         "The effective, legitimate path is a prescription treatment, which is now easy to access discreetly through licensed telehealth.",
+        "The one authorized exception is Eroxon, a topical gel the FDA cleared for over-the-counter sale in 2023 - but its U.S. retail launch has been delayed, so even it isn't reliably on shelves yet.",
       ],
       sections: [
         {
@@ -2864,8 +2865,16 @@ export const edConfig: SiteConfig = {
           body: `<p>You'll certainly <em>find</em> products on the shelf at Walmart, CVS, Walgreens and gas stations labeled for \"male enhancement\" or \"stamina\" - but it's important to know what they are. These are <strong>dietary supplements, not approved ED medications</strong>. A big-box or pharmacy shelf gives them an air of legitimacy, yet they're regulated as supplements, so the retailer stocking them is not a sign they've been proven to treat ED. The \"gas station\" single-serve pills are the riskiest of all - they're the category the FDA most often finds spiked with hidden drugs. So the answer to \"is there an OTC ED pill at Walmart?\" is: there are products sold there, but none is an FDA-approved ED drug, and the effective medicines still require a prescription.</p>`,
         },
         {
+          heading: "Can you buy Viagra or Cialis over the counter?",
+          body: `<p><strong>No - in the United States you cannot buy Viagra, Cialis or their generic versions (sildenafil and tadalafil) over the counter. They are prescription-only by law, so no pharmacy, supermarket or website can legally sell you the real medicine without a prescription.</strong> This is the single most common question men ask about OTC ED, and the answer is the same for every brand and every store.</p><ul><li><strong>&ldquo;Over-the-counter Viagra&rdquo; doesn't exist in the US.</strong> Sildenafil is a prescription drug; what's sold off the shelf under suggestive names is an unregulated supplement, not Viagra.</li><li><strong>&ldquo;Over-the-counter Cialis&rdquo; is the same.</strong> Tadalafil is prescription-only - even though a low daily tadalafil dose is also FDA-approved for an enlarged prostate, it still needs a prescription.</li><li><strong>Can you buy sildenafil over the counter?</strong> No - not in the US. Generic sildenafil is inexpensive, but it remains a prescription medicine wherever it's sold legitimately.</li><li><strong>What about other countries?</strong> The UK lets pharmacies sell a version called Viagra Connect without a doctor's prescription, but that is a UK pharmacy scheme and does not apply in the United States.</li></ul><p>The practical takeaway: the fastest legitimate way to get real sildenafil or tadalafil is an online telehealth intake - a licensed clinician can prescribe it in minutes and ship it discreetly. Compare licensed clinics on our <a href="/">ED treatment comparison</a>, and see the cheaper-generic angle in our guide to <a href="/articles/alternatives-to-viagra-and-cialis">alternatives to Viagra and Cialis</a>.</p>`,
+        },
+        {
           heading: "Are any over-the-counter ED pills FDA-approved?",
           body: `<p>No. <strong>No over-the-counter ED pill is FDA-approved to treat erectile dysfunction.</strong> The FDA approves the prescription PDE5 inhibitors (sildenafil, tadalafil, vardenafil) and a handful of other prescription ED treatments - all of which require a clinician. Supplements marketed for ED are not FDA-approved drugs; the FDA reviews them only as supplements, and has in fact issued ongoing warnings about OTC \"male enhancement\" products hiding undeclared drug ingredients. If a product claims to be an \"FDA-approved over-the-counter Viagra alternative,\" treat that as a red flag, not a feature.</p>`,
+        },
+        {
+          heading: "Is there a new over-the-counter ED gel (Eroxon)?",
+          body: `<p><strong>Yes - with a big caveat. In 2023 the FDA authorized Eroxon (also called MED3000) for over-the-counter sale, making it the first-ever OTC erectile-dysfunction treatment cleared in the US. But it's a topical gel, not a pill, and its US retail launch has been repeatedly delayed - so even this one authorized option isn't reliably on American shelves yet.</strong></p><p>What's actually true about Eroxon, without the hype:</p><ul><li><strong>It's a gel, not something you swallow.</strong> You apply it to the head of the penis, and it's designed to work within about 10 minutes through a physical stimulation and evaporative-cooling mechanism rather than a drug absorbed into the bloodstream - which is how it qualified for over-the-counter sale (<a href="https://www.webmd.com/erectile-dysfunction/news/20230613/cm/fda-approves-first-ever-otc-erectile-dysfunction-gel" target="_blank" rel="noopener noreferrer">FDA De Novo authorization, June 2023</a>).</li><li><strong>US availability is the catch.</strong> Despite the 2023 authorization, the manufacturer has pushed the US launch back more than once, and no confirmed nationwide retail rollout or price has been announced. So far it's reliably sold only in the UK (around £24.99 for a four-pack).</li><li><strong>The evidence is modest.</strong> Eroxon is aimed at milder ED, and its effect is gentler and less reliable than prescription PDE5 inhibitors - it's a genuine OTC option, not a replacement for real medication for most men.</li></ul><p>So if you ever do see &ldquo;Eroxon&rdquo; on a pharmacy shelf, it's the one legitimate over-the-counter ED product - but for dependable results, especially with moderate or severe ED, a prescription medicine through a licensed clinician remains the effective route. Compare those options on our <a href="/">ED treatment comparison</a>.</p>`,
         },
         {
           heading: "OTC ED products and your heart: the nitrate warning",
