@@ -56,6 +56,21 @@ const REVIEW_SEO_OVERRIDES: Record<string, { title: string; description: string 
     description:
       "An honest, independent Rodeo Men's Health review - the compounded sublingual 4-in-1 ED formula (sildenafil, tadalafil, apomorphine and L-citrulline in one under-the-tongue dose). Real per-dose pricing, what the formula is, the compounded caveats, and whether it's legit and worth it in 2026.",
   },
+  directmeds: {
+    title: "DirectMeds (DirectMax) Review 2026: Cost & Is It Legit?",
+    description:
+      "An honest, independent DirectMeds review - its DirectMax is a compounded 3-in-1 rapid-dissolve ED tablet (sildenafil, tadalafil and apomorphine in one dose). Real per-dose cost, what's actually in it, the compounded caveats, who it's best for, and whether it's legit and worth it in 2026.",
+  },
+  rugiet: {
+    title: "Rugiet Ready Review 2026: Cost, Ingredients & Is It Legit?",
+    description:
+      "An honest, independent Rugiet Ready review - the compounded 3-in-1 dissolvable troche (sildenafil, tadalafil and apomorphine in one customizable dose). Real cost, what's in it, the compounded caveats worth knowing, who it fits, and whether it's legit and worth it in 2026.",
+  },
+  hims: {
+    title: "Hims ED Review 2026: Cost, Does It Work & Is It Legit?",
+    description:
+      "An honest, independent Hims ED review - the mainstream men's-health brand with generic and brand-name Viagra & Cialis, daily tadalafil and chewable hard mints. Real pricing from ~$2/dose, whether it works, the subscription-billing points to know, and whether it's legit and worth it in 2026.",
+  },
 };
 
 const REVIEW_LEGIT: Record<string, { verdict: string; signals: string[] }> = {};
