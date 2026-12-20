@@ -180,6 +180,27 @@ html[data-hub] .hub-name {
     white-space: nowrap;
   }
 }
+/* ───── Inline SVG diagrams (original, accessible data visuals) ───── */
+.article-body figure {
+  margin: 1.5em 0;
+}
+.article-body figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 660px;
+  margin: 0 auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+}
+.article-body figcaption {
+  margin-top: 0.6em;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #6b7280;
+}
 .article-body .qa {
   margin: 0 0 1.1em;
   padding: 14px 18px;

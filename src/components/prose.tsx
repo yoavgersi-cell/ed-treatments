@@ -107,8 +107,11 @@ function maybeSplitPlainBody(html: string): string {
 
 export function enhanceArticleHtml(html: string): string {
   const parts = maybeSplitPlainBody(html).split(/(<[^>]+>)/g);
-  const SKIP_OPEN = /^<(a|strong|b|h[1-6])\b/i;
-  const SKIP_CLOSE = /^<\/(a|strong|b|h[1-6])>/i;
+  // svg is included so the number-bolding below never injects an (invalid)
+  // <strong> into an inline SVG chart's <text> - everything between <svg> and
+  // </svg> is skipped.
+  const SKIP_OPEN = /^<(a|strong|b|h[1-6]|svg)\b/i;
+  const SKIP_CLOSE = /^<\/(a|strong|b|h[1-6]|svg)>/i;
   let skipDepth = 0;
   return parts
     .map((part) => {
